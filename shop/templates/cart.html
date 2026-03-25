@@ -1,0 +1,12 @@
+<h2>🛒 Cart</h2>
+
+{% for item in items %}
+<p>{{ item.product.name }} - ₹{{ item.product.price }}</p>
+<p>Qty: {{ item.quantity }}</p>
+<a href="/remove/{{ item.id }}/">Remove</a>
+<hr>
+{% endfor %}
+
+<h3>Total: ₹{{ total }}</h3>
+
+<a href="/checkout/">Checkout</a>
